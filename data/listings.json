@@ -1814,5 +1814,131 @@
     "lastVerified": "2026-11-11",
     "sourceUrl": "https://github.com/stripe/link-cli/pull/518",
     "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "perform-ai-ucp-acp-readiness-checker",
+    "name": "Perform.AI UCP and ACP Readiness Checker",
+    "description": "Free storefront scanner with 147 published-spec and web checks for UCP and ACP readiness; its score does not prove a completed purchase.",
+    "url": "https://www.perform.ai/products/ai-commerce-visibility/ucp-checker",
+    "category": "developer-tools",
+    "tags": [
+      "ucp",
+      "acp",
+      "readiness",
+      "scanner"
+    ],
+    "capabilities": [
+      "product-discovery"
+    ],
+    "status": "verified",
+    "pricing": "free",
+    "ucpEndpoint": null,
+    "ucpStatus": "ecosystem",
+    "addedDate": "2026-11-18",
+    "lastVerified": "2026-11-18",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/performai-launches-ucp-and-acp-readiness-checker-for-online-stores-302943404.html",
+    "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "ucp-food-checkout-capability",
+    "name": "UCP Food Checkout Capability",
+    "description": "Official draft capability for prepared-food checkout sessions, with fulfillment and tip extensions; not a stable release.",
+    "url": "https://ucp.dev/draft/specification/food/checkout/",
+    "category": "developer-tools",
+    "tags": [
+      "food",
+      "checkout",
+      "draft-specification"
+    ],
+    "capabilities": [
+      "checkout"
+    ],
+    "status": "unverified",
+    "openSource": true,
+    "githubUrl": "https://github.com/Universal-Commerce-Protocol/ucp/pull/897",
+    "docsUrl": "https://ucp.dev/draft/specification/food/checkout/",
+    "pricing": "free",
+    "ucpEndpoint": null,
+    "ucpStatus": "announced",
+    "addedDate": "2026-11-18",
+    "lastVerified": "2026-11-18",
+    "sourceUrl": "https://github.com/Universal-Commerce-Protocol/ucp/discussions/1077",
+    "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "ucp-agentic-shopping-demo",
+    "name": "UCP Agentic Shopping Demo",
+    "description": "Browser and CLI demo using a live Shopify store for UCP discovery, catalog, cart, checkout creation, and buyer handoff; it does not complete payment.",
+    "url": "https://github.com/resistorsoftware/ucp-agentic-demo",
+    "category": "developer-tools",
+    "tags": [
+      "ucp",
+      "shopify",
+      "demo",
+      "open-source"
+    ],
+    "capabilities": [
+      "product-discovery",
+      "checkout"
+    ],
+    "status": "verified",
+    "openSource": true,
+    "githubUrl": "https://github.com/resistorsoftware/ucp-agentic-demo",
+    "pricing": "free",
+    "ucpEndpoint": null,
+    "ucpStatus": "ecosystem",
+    "addedDate": "2026-11-18",
+    "lastVerified": "2026-11-18",
+    "sourceUrl": "https://github.com/resistorsoftware/ucp-agentic-demo",
+    "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "goodterms",
+    "name": "GoodTerms",
+    "description": "Public prototype using Shopify UCP catalog and Ask to compare store policies with a buyer's conditions before merchant checkout handoff.",
+    "url": "https://github.com/Jagga-tech/Good-Terms",
+    "category": "agent-integrations",
+    "tags": [
+      "ucp",
+      "shopify",
+      "policy-checking",
+      "prototype"
+    ],
+    "capabilities": [
+      "product-discovery"
+    ],
+    "status": "verified",
+    "githubUrl": "https://github.com/Jagga-tech/Good-Terms",
+    "ucpEndpoint": null,
+    "ucpStatus": "ecosystem",
+    "addedDate": "2026-11-18",
+    "lastVerified": "2026-11-18",
+    "sourceUrl": "https://github.com/Jagga-tech/Good-Terms",
+    "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "snapfolda",
+    "name": "SnapFolda",
+    "description": "iPhone case merchant with a live Shopify UCP profile advertising MCP shopping, cart, checkout, and order capabilities; no purchase was tested.",
+    "url": "https://snapfolda.com",
+    "category": "merchants",
+    "tags": [
+      "phone-cases",
+      "shopify",
+      "mcp",
+      "verified-live"
+    ],
+    "capabilities": [
+      "product-discovery",
+      "checkout",
+      "order-management"
+    ],
+    "status": "verified",
+    "ucpEndpoint": "https://snapfolda.com/.well-known/ucp",
+    "ucpStatus": "live",
+    "addedDate": "2026-11-18",
+    "lastVerified": "2026-11-18",
+    "sourceUrl": "https://snapfolda.com/.well-known/ucp",
+    "evidenceStatus": "endpoint-verified"
   }
 ]

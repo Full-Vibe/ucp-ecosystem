@@ -94,6 +94,10 @@
 - **[Vercel Shop](https://vercel.shop)** — Open-source Next.js storefront template for Shopify that forwards merchant UCP discovery and MCP endpoints for shopping agents. [Vercel announced general availability](https://vercel.com/blog/vercel-and-shopify-make-agents-first-class-shoppers) on October 16, 2026.
 
 - **[Stripe Link CLI](https://github.com/stripe/link-cli)**: Stripe agent-wallet CLI with UCP catalog search and checkout commands. [UCP checkout updates](https://github.com/stripe/link-cli/pull/518) shipped November 6, 2026.
+- **[Perform.AI UCP and ACP Readiness Checker](https://www.perform.ai/products/ai-commerce-visibility/ucp-checker)** — Free storefront scanner with 147 published-spec and web checks; its readiness score does not prove a completed purchase. *(Launched November 18, 2026)*
+- **[UCP Food Checkout Capability](https://ucp.dev/draft/specification/food/checkout/)** — Official draft for prepared-food checkout sessions, with fulfillment and tip extensions. It is not a stable release. *(Draft announced November 13, 2026)*
+- **[UCP Agentic Shopping Demo](https://github.com/resistorsoftware/ucp-agentic-demo)** — Browser and CLI demo using a live Shopify store for UCP discovery, catalog, cart, checkout creation, and buyer handoff. It does not complete payment. *(Added November 2026)*
+- **[GoodTerms](https://github.com/Jagga-tech/Good-Terms)** — Public prototype that checks Shopify store policies against a buyer's conditions using UCP catalog and Ask calls, then hands off to merchant checkout. *(Added November 2026)*
 
 ## 🛒 Merchants
 
@@ -125,6 +129,7 @@
 - **[Anker](https://www.anker.com)** — Electronics brand with a live Shopify UCP manifest advertising the 2026-04-08 shopping service and MCP transport. *(Verified October 2026)*
 - **[Newegg](https://www.newegg.com)** — Electronics retailer offering UCP-powered checkout for eligible US products inside Google Search AI Mode and Gemini. Newegg remains the merchant of record. *(Announced October 8, 2026)*
 - **[Vercel Store](https://vercel.store)** — Vercel's Shopify merchandise store with a [live UCP profile](https://vercel.store/.well-known/ucp) advertising shopping over MCP and checkout capabilities. *(Verified October 21, 2026)*
+- **[SnapFolda](https://snapfolda.com)** — iPhone case merchant with a [live UCP profile](https://snapfolda.com/.well-known/ucp) advertising Shopify shopping over MCP, cart, checkout, and order capabilities. Discovery was verified November 18, 2026; no purchase was tested.
 
 - **[UCP Demo Playground](https://ucp-demo.web.app)** — Community-built interactive playground for experimenting with UCP, built following Google's developer guide.
 - **[Upsonic UCP Client Python](https://github.com/Upsonic/ucp-client-python)** — Python client library for UCP by Upsonic, providing a high-level API for agent-side UCP interactions.
