@@ -98,6 +98,7 @@
 - **[UCP Food Checkout Capability](https://ucp.dev/draft/specification/food/checkout/)** — Official draft for prepared-food checkout sessions, with fulfillment and tip extensions. It is not a stable release. *(Draft announced November 13, 2026)*
 - **[UCP Agentic Shopping Demo](https://github.com/resistorsoftware/ucp-agentic-demo)** — Browser and CLI demo using a live Shopify store for UCP discovery, catalog, cart, checkout creation, and buyer handoff. It does not complete payment. *(Added November 2026)*
 - **[GoodTerms](https://github.com/Jagga-tech/Good-Terms)** — Public prototype that checks Shopify store policies against a buyer's conditions using UCP catalog and Ask calls, then hands off to merchant checkout. *(Added November 2026)*
+- **[UCP Supplier Gateway](https://github.com/swapnull-in/ucp-supplier-gateway)** — Open-source B2B reference gateway for UCP catalog, cart, checkout, order, and draft quote flows over REST and MCP. Its SAP Commerce OCC adapter is mocked; it is not production-ready. *(Added November 26, 2026)*
 
 ## 🛒 Merchants
 

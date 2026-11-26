@@ -1940,5 +1940,24 @@
     "lastVerified": "2026-11-18",
     "sourceUrl": "https://snapfolda.com/.well-known/ucp",
     "evidenceStatus": "endpoint-verified"
+  },
+  {
+    "slug": "ucp-supplier-gateway",
+    "name": "UCP Supplier Gateway",
+    "description": "Open-source reference supplier gateway for B2B UCP catalog, cart, checkout, order, and draft quote flows over REST and MCP, backed by a mock SAP Commerce OCC adapter; not production-ready.",
+    "url": "https://github.com/swapnull-in/ucp-supplier-gateway",
+    "category": "developer-tools",
+    "tags": ["b2b", "reference-implementation", "sap-commerce", "mcp", "open-source"],
+    "capabilities": ["product-discovery", "checkout", "order-management"],
+    "status": "verified",
+    "openSource": true,
+    "githubUrl": "https://github.com/swapnull-in/ucp-supplier-gateway",
+    "pricing": "free",
+    "ucpEndpoint": null,
+    "ucpStatus": "ecosystem",
+    "addedDate": "2026-11-26",
+    "lastVerified": "2026-11-26",
+    "sourceUrl": "https://github.com/swapnull-in/ucp-supplier-gateway",
+    "evidenceStatus": "source-verified"
   }
 ]
