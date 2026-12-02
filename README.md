@@ -50,6 +50,10 @@
 
 ## 🔧 Developer Tools
 
+- **[Qoliber UCP Catalog](https://github.com/qoliber/ucp)** — Open-source Magento module for UCP catalog discovery, search, lookup, and product detail over REST; no checkout or payments. *(Added December 2026)*
+- **[Qoliber UCP MCP](https://github.com/qoliber/ucp-mcp)** — Optional MCP transport for the Qoliber Magento UCP catalog, exposing search, lookup, and product-detail tools. *(Added December 2026)*
+- **[ucp-ap2-go](https://github.com/abcubed3/ucp-ap2-go)** — Go SDK for UCP client and merchant flows with AP2 verification, REST/MCP transports, and checkout examples. *(Added December 2026)*
+
 - **[UCP Python SDK (Official)](https://github.com/Universal-Commerce-Protocol/python-sdk)** — The official Python library for UCP with Pydantic models, maintained by the UCP organization.
 - **[UCP Specification](https://github.com/Universal-Commerce-Protocol/ucp)** — Official Universal Commerce Protocol specification and documentation repository maintained by the UCP organization.
 - **[UCP JavaScript SDK (Official)](https://github.com/Universal-Commerce-Protocol/js-sdk)** — Official generated TypeScript types and Zod schemas for validating UCP payloads.
