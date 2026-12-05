@@ -2016,5 +2016,21 @@
     "lastVerified": "2026-12-02",
     "sourceUrl": "https://github.com/abcubed3/ucp-ap2-go",
     "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "tiendanube",
+    "name": "Tiendanube / Nuvemshop",
+    "description": "Latin American e-commerce platform. Its stores publish /.well-known/ucp pointing to ucp.tiendanube.com/stores/{store_id}, with catalog search, cart and a checkout that hands payment back to the store; each store also exposes a public MCP at /api/mcp.",
+    "url": "https://www.tiendanube.com",
+    "category": "platforms",
+    "tags": ["latam", "tiendanube", "nuvemshop", "platform", "mcp"],
+    "capabilities": ["product-discovery", "checkout"],
+    "status": "community-submitted",
+    "ucpEndpoint": "https://ucp.tiendanube.com/stores/7996433",
+    "ucpStatus": "live",
+    "addedDate": "2026-12-05",
+    "lastVerified": "2026-12-05",
+    "sourceUrl": "https://www.prnewswire.com/mx/comunicados-de-prensa/tiendanube-abre-sus-tiendas-a-las-compras-hechas-por-asistentes-de-ia-en-mexico-302954182.html",
+    "evidenceStatus": "source-verified"
   }
 ]
