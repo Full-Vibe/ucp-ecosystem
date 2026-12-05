@@ -2016,5 +2016,24 @@
     "lastVerified": "2026-12-02",
     "sourceUrl": "https://github.com/abcubed3/ucp-ap2-go",
     "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "katal-tiendanube-agent-search",
+    "name": "Katal agent search check for Tiendanube",
+    "description": "Free check that searches a Tiendanube or Nuvemshop store through its UCP catalog search and its /api/mcp, using category names and buyer synonyms from other countries, and reports how many products an agent finds in each; open-source script and dataset.",
+    "url": "https://katal.com.ar/vender-online/agentes-de-ia",
+    "category": "developer-tools",
+    "tags": ["tiendanube", "nuvemshop", "catalog-search", "readiness-checker", "latam", "open-source"],
+    "capabilities": ["product-discovery"],
+    "status": "community-submitted",
+    "openSource": true,
+    "githubUrl": "https://github.com/lautarolaq/katal-agentes-tiendanube",
+    "pricing": "free",
+    "ucpEndpoint": null,
+    "ucpStatus": "ecosystem",
+    "addedDate": "2026-12-05",
+    "lastVerified": "2026-12-05",
+    "sourceUrl": "https://github.com/lautarolaq/katal-agentes-tiendanube",
+    "evidenceStatus": "self-reported"
   }
 ]
