@@ -2016,5 +2016,57 @@
     "lastVerified": "2026-12-02",
     "sourceUrl": "https://github.com/abcubed3/ucp-ap2-go",
     "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "museconnect",
+    "name": "MuseConnect",
+    "description": "Open-source WooCommerce plugin exposing a UCP profile, catalog reads, and checkout-session handoff; autonomous Stripe checkout is opt-in and requires strict signature verification.",
+    "url": "https://wordpress.org/plugins/museconnect/",
+    "category": "developer-tools",
+    "tags": [
+      "woocommerce",
+      "wordpress",
+      "plugin",
+      "checkout",
+      "open-source"
+    ],
+    "capabilities": [
+      "product-discovery",
+      "checkout"
+    ],
+    "status": "verified",
+    "openSource": true,
+    "githubUrl": "https://github.com/WPPlugins/museconnect",
+    "pricing": "free",
+    "ucpStatus": "ecosystem",
+    "addedDate": "2026-12-09",
+    "sourceUrl": "https://wordpress.org/plugins/museconnect/",
+    "lastVerified": "2026-12-09",
+    "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "ucp-catalog-fediim",
+    "name": "UCP catalog",
+    "description": "Open-source searchable catalog of shops publishing UCP profiles, with JSON data, an API, and MCP tools for shop discovery.",
+    "url": "https://ucpcatalog.anysdui.dev/",
+    "category": "developer-tools",
+    "tags": [
+      "directory",
+      "catalog",
+      "mcp",
+      "open-source"
+    ],
+    "capabilities": [
+      "product-discovery"
+    ],
+    "status": "verified",
+    "openSource": true,
+    "githubUrl": "https://github.com/fediim-dev/ucp-catalog",
+    "pricing": "free",
+    "ucpStatus": "ecosystem",
+    "addedDate": "2026-12-09",
+    "sourceUrl": "https://github.com/fediim-dev/ucp-catalog",
+    "lastVerified": "2026-12-09",
+    "evidenceStatus": "source-verified"
   }
 ]

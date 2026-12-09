@@ -104,6 +104,9 @@
 - **[GoodTerms](https://github.com/Jagga-tech/Good-Terms)** — Public prototype that checks Shopify store policies against a buyer's conditions using UCP catalog and Ask calls, then hands off to merchant checkout. *(Added November 2026)*
 - **[UCP Supplier Gateway](https://github.com/swapnull-in/ucp-supplier-gateway)** — Open-source B2B reference gateway for UCP catalog, cart, checkout, order, and draft quote flows over REST and MCP. Its SAP Commerce OCC adapter is mocked; it is not production-ready. *(Added November 26, 2026)*
 
+- **[MuseConnect](https://wordpress.org/plugins/museconnect/)** — Open-source WooCommerce plugin exposing a UCP profile, catalog reads, and checkout handoff. Autonomous Stripe checkout is opt-in with strict signature verification. *(Added December 2026)*
+- **[UCP catalog](https://ucpcatalog.anysdui.dev/)** — Searchable catalog of shops publishing UCP profiles, with JSON data, an API, and MCP shop-discovery tools. *(Added December 2026)*
+
 ## 🛒 Merchants
 
 - **[Nike](https://www.nike.com)** — Global sportswear brand with UCP checkout enabling AI-assisted shopping across footwear, apparel, and equipment.
