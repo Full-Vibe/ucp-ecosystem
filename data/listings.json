@@ -2068,5 +2068,23 @@
     "sourceUrl": "https://github.com/fediim-dev/ucp-catalog",
     "lastVerified": "2026-12-09",
     "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "arc-agentic-report-card",
+    "name": "ARC (Agentic Report Card)",
+    "description": "Free, dated record of what online stores publish for AI shopping agents, including whether each store serves a valid UCP profile, with a free UCP profile validator and a free MCP server; a valid profile does not prove checkout works.",
+    "url": "https://www.arcreport.ai",
+    "category": "developer-tools",
+    "tags": ["ucp", "validator", "readiness", "mcp", "directory"],
+    "capabilities": ["product-discovery"],
+    "status": "community-submitted",
+    "openSource": false,
+    "pricing": "free",
+    "ucpEndpoint": null,
+    "ucpStatus": "ecosystem",
+    "addedDate": "2026-12-11",
+    "lastVerified": "2026-12-11",
+    "sourceUrl": "https://www.arcreport.ai/developers/ucp-validator",
+    "evidenceStatus": "self-reported"
   }
 ]
