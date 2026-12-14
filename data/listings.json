@@ -1652,8 +1652,15 @@
     "description": "Announced in-app checkout for brand-direct purchases from TikTok ads, with a UCP-based Salesforce Commerce Cloud integration planned for phased rollout in Q1 2027.",
     "url": "https://newsroom.tiktok.com/tiktok-unveils-ai-powered-updates-for-advertisers-driving-discovery-action-and-measurable-business-outcomes?lang=en",
     "category": "social-commerce",
-    "tags": ["tiktok", "in-app-checkout", "social-commerce", "salesforce"],
-    "capabilities": ["checkout"],
+    "tags": [
+      "tiktok",
+      "in-app-checkout",
+      "social-commerce",
+      "salesforce"
+    ],
+    "capabilities": [
+      "checkout"
+    ],
     "status": "verified",
     "ucpEndpoint": null,
     "ucpStatus": "announced",
@@ -1668,8 +1675,17 @@
     "description": "Open-source shopping-agent CLI and Ruby merchant gems for UCP and MCP, with a Claude Code plugin and merchant adapters; shoppers approve payments.",
     "url": "https://github.com/tomtom87/Portage",
     "category": "developer-tools",
-    "tags": ["ucp", "mcp", "ruby", "shopping-agent", "open-source"],
-    "capabilities": ["product-discovery", "checkout"],
+    "tags": [
+      "ucp",
+      "mcp",
+      "ruby",
+      "shopping-agent",
+      "open-source"
+    ],
+    "capabilities": [
+      "product-discovery",
+      "checkout"
+    ],
     "status": "verified",
     "openSource": true,
     "githubUrl": "https://github.com/tomtom87/Portage",
@@ -1687,8 +1703,15 @@
     "description": "Electronics retailer offering UCP-powered checkout for eligible US products inside Google Search AI Mode and Gemini; Newegg remains the merchant of record.",
     "url": "https://www.newegg.com",
     "category": "merchants",
-    "tags": ["electronics", "google", "ai-mode", "gemini"],
-    "capabilities": ["checkout"],
+    "tags": [
+      "electronics",
+      "google",
+      "ai-mode",
+      "gemini"
+    ],
+    "capabilities": [
+      "checkout"
+    ],
     "status": "verified",
     "ucpEndpoint": null,
     "ucpStatus": "live",
@@ -1703,8 +1726,17 @@
     "description": "Open-source Next.js storefront template for Shopify that forwards merchant UCP discovery and MCP endpoints for shopping agents.",
     "url": "https://vercel.shop",
     "category": "developer-tools",
-    "tags": ["shopify", "nextjs", "storefront", "mcp", "open-source"],
-    "capabilities": ["product-discovery", "checkout"],
+    "tags": [
+      "shopify",
+      "nextjs",
+      "storefront",
+      "mcp",
+      "open-source"
+    ],
+    "capabilities": [
+      "product-discovery",
+      "checkout"
+    ],
     "status": "verified",
     "openSource": true,
     "githubUrl": "https://github.com/vercel/shop",
@@ -1723,8 +1755,16 @@
     "description": "Vercel's Shopify merchandise store with a live UCP profile advertising shopping over MCP and checkout capabilities.",
     "url": "https://vercel.store",
     "category": "merchants",
-    "tags": ["merchandise", "shopify", "mcp", "verified-live"],
-    "capabilities": ["product-discovery", "checkout"],
+    "tags": [
+      "merchandise",
+      "shopify",
+      "mcp",
+      "verified-live"
+    ],
+    "capabilities": [
+      "product-discovery",
+      "checkout"
+    ],
     "status": "verified",
     "ucpEndpoint": "https://vercel.store/.well-known/ucp",
     "ucpStatus": "live",
@@ -1739,8 +1779,14 @@
     "description": "Payment services provider that reported UCP availability for its e-commerce merchants in its October 2026 quarterly update; no public merchant endpoint was verified.",
     "url": "https://worldline.com",
     "category": "payment-handlers",
-    "tags": ["payments", "merchant-services", "ecommerce"],
-    "capabilities": ["checkout"],
+    "tags": [
+      "payments",
+      "merchant-services",
+      "ecommerce"
+    ],
+    "capabilities": [
+      "checkout"
+    ],
     "status": "verified",
     "ucpEndpoint": null,
     "ucpStatus": "announced",
@@ -1755,8 +1801,18 @@
     "description": "Open-source TypeScript and Python REST clients for UCP discovery, catalog, cart, checkout, and order operations; registry packages are not yet published.",
     "url": "https://github.com/agentic-commerce-lab/commerce-client-sdk",
     "category": "developer-tools",
-    "tags": ["ucp", "typescript", "python", "rest", "open-source"],
-    "capabilities": ["product-discovery", "checkout", "order-management"],
+    "tags": [
+      "ucp",
+      "typescript",
+      "python",
+      "rest",
+      "open-source"
+    ],
+    "capabilities": [
+      "product-discovery",
+      "checkout",
+      "order-management"
+    ],
     "status": "verified",
     "openSource": true,
     "githubUrl": "https://github.com/agentic-commerce-lab/commerce-client-sdk",
@@ -1774,8 +1830,15 @@
     "description": "Open-source CLI and web scanner checking storefront UCP discovery, product structured data, feeds, agent access, and checkout signals; the score does not prove a completed purchase.",
     "url": "https://github.com/devladpopov/agent-audit",
     "category": "developer-tools",
-    "tags": ["ucp", "readiness", "scanner", "open-source"],
-    "capabilities": ["product-discovery"],
+    "tags": [
+      "ucp",
+      "readiness",
+      "scanner",
+      "open-source"
+    ],
+    "capabilities": [
+      "product-discovery"
+    ],
     "status": "verified",
     "openSource": true,
     "githubUrl": "https://github.com/devladpopov/agent-audit",
@@ -1947,8 +2010,18 @@
     "description": "Open-source reference supplier gateway for B2B UCP catalog, cart, checkout, order, and draft quote flows over REST and MCP, backed by a mock SAP Commerce OCC adapter; not production-ready.",
     "url": "https://github.com/swapnull-in/ucp-supplier-gateway",
     "category": "developer-tools",
-    "tags": ["b2b", "reference-implementation", "sap-commerce", "mcp", "open-source"],
-    "capabilities": ["product-discovery", "checkout", "order-management"],
+    "tags": [
+      "b2b",
+      "reference-implementation",
+      "sap-commerce",
+      "mcp",
+      "open-source"
+    ],
+    "capabilities": [
+      "product-discovery",
+      "checkout",
+      "order-management"
+    ],
     "status": "verified",
     "openSource": true,
     "githubUrl": "https://github.com/swapnull-in/ucp-supplier-gateway",
@@ -1966,8 +2039,15 @@
     "description": "Open-source Magento module implementing UCP catalog discovery, search, lookup, and product detail over REST; checkout and payments are not included.",
     "url": "https://github.com/qoliber/ucp",
     "category": "developer-tools",
-    "tags": ["magento", "catalog", "rest", "open-source"],
-    "capabilities": ["product-discovery"],
+    "tags": [
+      "magento",
+      "catalog",
+      "rest",
+      "open-source"
+    ],
+    "capabilities": [
+      "product-discovery"
+    ],
     "status": "verified",
     "openSource": true,
     "githubUrl": "https://github.com/qoliber/ucp",
@@ -1985,8 +2065,15 @@
     "description": "Optional Magento MCP transport for Qoliber's UCP catalog, exposing search, lookup, and product-detail tools; requires the base catalog module.",
     "url": "https://github.com/qoliber/ucp-mcp",
     "category": "developer-tools",
-    "tags": ["magento", "catalog", "mcp", "open-source"],
-    "capabilities": ["product-discovery"],
+    "tags": [
+      "magento",
+      "catalog",
+      "mcp",
+      "open-source"
+    ],
+    "capabilities": [
+      "product-discovery"
+    ],
     "status": "verified",
     "openSource": true,
     "githubUrl": "https://github.com/qoliber/ucp-mcp",
@@ -2004,8 +2091,17 @@
     "description": "Open-source Go SDK for UCP client and merchant flows, with AP2 mandate verification, REST/MCP transports, and example checkout agents.",
     "url": "https://github.com/abcubed3/ucp-ap2-go",
     "category": "developer-tools",
-    "tags": ["go", "sdk", "ap2", "mcp", "open-source"],
-    "capabilities": ["checkout", "payment-token-exchange"],
+    "tags": [
+      "go",
+      "sdk",
+      "ap2",
+      "mcp",
+      "open-source"
+    ],
+    "capabilities": [
+      "checkout",
+      "payment-token-exchange"
+    ],
     "status": "verified",
     "openSource": true,
     "githubUrl": "https://github.com/abcubed3/ucp-ap2-go",
@@ -2067,6 +2163,90 @@
     "addedDate": "2026-12-09",
     "sourceUrl": "https://github.com/fediim-dev/ucp-catalog",
     "lastVerified": "2026-12-09",
+    "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "youtube-ads-ucp-checkout",
+    "name": "YouTube Ads UCP Checkout",
+    "description": "Google is rolling out UCP-powered Google Pay checkout in YouTube ads on mobile and connected TV in the US, across Demand Gen and Performance Max campaigns.",
+    "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+    "category": "platforms",
+    "tags": [
+      "youtube",
+      "google-ads",
+      "checkout",
+      "social-commerce"
+    ],
+    "capabilities": [
+      "checkout"
+    ],
+    "ucpStatus": "announced",
+    "addedDate": "2026-12-13",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+    "lastVerified": "2026-12-13",
+    "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "ucp-ruby",
+    "name": "ucp-ruby",
+    "description": "Independent Ruby SDK for UCP with generated models, offline schema validation, and an experimental REST runtime; not an official UCP SDK.",
+    "url": "https://github.com/rociiu/ucp-ruby",
+    "category": "developer-tools",
+    "tags": [
+      "ruby",
+      "sdk",
+      "open-source"
+    ],
+    "capabilities": [
+      "checkout",
+      "product-discovery"
+    ],
+    "status": "verified",
+    "openSource": true,
+    "githubUrl": "https://github.com/rociiu/ucp-ruby",
+    "pricing": "free",
+    "ucpStatus": "ecosystem",
+    "addedDate": "2026-12-13",
+    "sourceUrl": "https://github.com/rociiu/ucp-ruby",
+    "lastVerified": "2026-12-13",
+    "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "kong",
+    "name": "KONG",
+    "description": "Pet-products merchant named by Google as onboarding to UCP checkout on Google through BigCommerce; no live merchant UCP endpoint independently verified.",
+    "url": "https://www.kongcompany.com/",
+    "category": "merchants",
+    "tags": [
+      "pet-products",
+      "bigcommerce"
+    ],
+    "capabilities": [
+      "checkout"
+    ],
+    "ucpStatus": "announced",
+    "addedDate": "2026-12-13",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+    "lastVerified": "2026-12-13",
+    "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "sharkninja",
+    "name": "SharkNinja",
+    "description": "Home-appliance merchant named by Google as onboarding to UCP checkout on Google through Salesforce; no live merchant UCP endpoint independently verified.",
+    "url": "https://www.sharkninja.com/",
+    "category": "merchants",
+    "tags": [
+      "home-appliances",
+      "salesforce"
+    ],
+    "capabilities": [
+      "checkout"
+    ],
+    "ucpStatus": "announced",
+    "addedDate": "2026-12-13",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+    "lastVerified": "2026-12-13",
     "evidenceStatus": "source-verified"
   }
 ]

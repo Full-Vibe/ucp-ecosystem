@@ -30,6 +30,7 @@
 - **[Commerce Inc (BigCommerce)](https://www.commerce.com)** — Parent of BigCommerce and Feedonomics; announced UCP endorsement to enable merchants to sell directly across Google AI surfaces. *(announced March 2026)*
 - **[Amazon](https://www.amazon.com)** — World's largest e-commerce marketplace and UCP Tech Council member (joined April 2026), bringing hundreds of millions of shoppers and sellers into the agentic commerce ecosystem. *(Tech Council April 2026)*
 - **[Google Universal Cart](https://shopping.google.com)** — Google's cross-merchant shopping cart, available in the US across Search and the Gemini app with UCP-powered checkout. *(US launch October 2026)*
+- **[YouTube Ads UCP Checkout](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/)** — Google is rolling out UCP-powered Google Pay checkout in YouTube ads on mobile and connected TV in the US. *(Announced December 10, 2026)*
 
 ## 💳 Payment Handlers
 
@@ -53,6 +54,7 @@
 - **[Qoliber UCP Catalog](https://github.com/qoliber/ucp)** — Open-source Magento module for UCP catalog discovery, search, lookup, and product detail over REST; no checkout or payments. *(Added December 2026)*
 - **[Qoliber UCP MCP](https://github.com/qoliber/ucp-mcp)** — Optional MCP transport for the Qoliber Magento UCP catalog, exposing search, lookup, and product-detail tools. *(Added December 2026)*
 - **[ucp-ap2-go](https://github.com/abcubed3/ucp-ap2-go)** — Go SDK for UCP client and merchant flows with AP2 verification, REST/MCP transports, and checkout examples. *(Added December 2026)*
+- **[ucp-ruby](https://github.com/rociiu/ucp-ruby)** — Independent Ruby SDK with generated protocol models, offline schema validation, and an experimental REST runtime. Not an official UCP SDK. *(Added December 2026)*
 
 - **[UCP Python SDK (Official)](https://github.com/Universal-Commerce-Protocol/python-sdk)** — The official Python library for UCP with Pydantic models, maintained by the UCP organization.
 - **[UCP Specification](https://github.com/Universal-Commerce-Protocol/ucp)** — Official Universal Commerce Protocol specification and documentation repository maintained by the UCP organization.
@@ -108,6 +110,9 @@
 - **[UCP catalog](https://ucpcatalog.anysdui.dev/)** — Searchable catalog of shops publishing UCP profiles, with JSON data, an API, and MCP shop-discovery tools. *(Added December 2026)*
 
 ## 🛒 Merchants
+
+- **[KONG](https://www.kongcompany.com/)** — Named by Google as a BigCommerce merchant onboarding to UCP checkout on Google; a live merchant endpoint was not independently verified. [Source](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/). *(Announced December 2026)*
+- **[SharkNinja](https://www.sharkninja.com/)** — Named by Google as a Salesforce-powered merchant onboarding to UCP checkout on Google; a live merchant endpoint was not independently verified. [Source](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/). *(Announced December 2026)*
 
 - **[Nike](https://www.nike.com)** — Global sportswear brand with UCP checkout enabling AI-assisted shopping across footwear, apparel, and equipment.
 - **[Allbirds](https://www.allbirds.com)** — Sustainable footwear brand with UCP-enabled checkout for eco-conscious AI-assisted shopping.
