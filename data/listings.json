@@ -2273,5 +2273,32 @@
     "sourceUrl": "https://github.com/saschawitaseck/ucp-conformance-action",
     "lastVerified": "2026-12-16",
     "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "acr-scanner",
+    "name": "acr-scanner (Agent Commerce Ratings)",
+    "description": "Open-source Python CLI and GitHub Action that score a storefront's readiness for AI shopping agents on a public, versioned grid; its UCP checks cover profile discovery, a checkout capability, payment handlers and MCP endpoints. It does not validate profiles against the UCP schema or test a completed purchase.",
+    "url": "https://github.com/aithos-ecommerce/acr-scanner",
+    "category": "developer-tools",
+    "tags": [
+      "ucp",
+      "readiness",
+      "scanner",
+      "open-source"
+    ],
+    "capabilities": [
+      "product-discovery"
+    ],
+    "status": "community-submitted",
+    "openSource": true,
+    "githubUrl": "https://github.com/aithos-ecommerce/acr-scanner",
+    "docsUrl": "https://agentcommerceratings.com/methodology/",
+    "pricing": "free",
+    "ucpEndpoint": null,
+    "ucpStatus": "ecosystem",
+    "addedDate": "2026-12-14",
+    "lastVerified": "2026-12-23",
+    "sourceUrl": "https://github.com/aithos-ecommerce/acr-scanner",
+    "evidenceStatus": "self-reported"
   }
 ]
