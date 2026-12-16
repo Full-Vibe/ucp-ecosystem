@@ -617,7 +617,7 @@
   {
     "slug": "commerce-inc-bigcommerce",
     "name": "Commerce Inc (BigCommerce)",
-    "description": "Commerce Inc (Nasdaq: CMRC), parent of BigCommerce and Feedonomics, announced UCP endorsement enabling merchants to sell directly across Google AI surfaces including AI Mode in Search.",
+    "description": "Eligible BigCommerce stores can now offer UCP-powered direct checkout in Google Search AI Mode and Gemini; availability is subject to eligibility.",
     "url": "https://www.commerce.com",
     "category": "platforms",
     "tags": [
@@ -627,9 +627,11 @@
       "feedonomics",
       "open-saas"
     ],
-    "ucpStatus": "announced",
+    "ucpStatus": "live",
     "addedDate": "2026-03-25",
-    "sourceUrl": "https://blog.google/products-and-platforms/products/shopping/ucp-updates/"
+    "sourceUrl": "https://investors.bigcommerce.com/news-releases/news-release-details/commerce-enables-bigcommerce-merchants-integrate-ucp-across/",
+    "lastVerified": "2026-12-16",
+    "evidenceStatus": "source-verified"
   },
   {
     "slug": "ucp-cart-capability",
@@ -2247,6 +2249,29 @@
     "addedDate": "2026-12-13",
     "sourceUrl": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
     "lastVerified": "2026-12-13",
+    "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "ucp-conformance-action",
+    "name": "UCP Conformance Action",
+    "description": "Unofficial GitHub Action that runs the official UCP conformance suite against a UCP test server and fails CI on tested rule violations.",
+    "url": "https://github.com/saschawitaseck/ucp-conformance-action",
+    "category": "developer-tools",
+    "tags": [
+      "github-actions",
+      "conformance",
+      "testing",
+      "ci",
+      "open-source"
+    ],
+    "status": "verified",
+    "openSource": true,
+    "githubUrl": "https://github.com/saschawitaseck/ucp-conformance-action",
+    "pricing": "free",
+    "ucpStatus": "ecosystem",
+    "addedDate": "2026-12-16",
+    "sourceUrl": "https://github.com/saschawitaseck/ucp-conformance-action",
+    "lastVerified": "2026-12-16",
     "evidenceStatus": "source-verified"
   }
 ]

@@ -27,7 +27,7 @@
 - **[Target](https://www.target.com)** — Major US retailer with UCP-enabled checkout supporting AI-driven product discovery and same-day delivery.
 - **[Walmart](https://www.walmart.com)** — World's largest retailer with UCP checkout enabling AI-assisted shopping across millions of SKUs.
 - **[Salesforce Agentforce Commerce](https://www.salesforce.com/news/stories/google-universal-commerce-protocol-support-announcement/)** — Salesforce announced native UCP support for Agentforce Commerce merchants, enabling AI-driven shopping journeys across Google AI surfaces. *(announced March 2026)*
-- **[Commerce Inc (BigCommerce)](https://www.commerce.com)** — Parent of BigCommerce and Feedonomics; announced UCP endorsement to enable merchants to sell directly across Google AI surfaces. *(announced March 2026)*
+- **[Commerce Inc (BigCommerce)](https://www.commerce.com)** — Eligible BigCommerce stores can now offer UCP-powered direct checkout in Google Search AI Mode and Gemini. [Announcement](https://investors.bigcommerce.com/news-releases/news-release-details/commerce-enables-bigcommerce-merchants-integrate-ucp-across/). *(Available December 2026)*
 - **[Amazon](https://www.amazon.com)** — World's largest e-commerce marketplace and UCP Tech Council member (joined April 2026), bringing hundreds of millions of shoppers and sellers into the agentic commerce ecosystem. *(Tech Council April 2026)*
 - **[Google Universal Cart](https://shopping.google.com)** — Google's cross-merchant shopping cart, available in the US across Search and the Gemini app with UCP-powered checkout. *(US launch October 2026)*
 - **[YouTube Ads UCP Checkout](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/)** — Google is rolling out UCP-powered Google Pay checkout in YouTube ads on mobile and connected TV in the US. *(Announced December 10, 2026)*
@@ -51,6 +51,7 @@
 
 ## 🔧 Developer Tools
 
+- **[UCP Conformance Action](https://github.com/saschawitaseck/ucp-conformance-action)** — Unofficial GitHub Action that runs the official UCP conformance suite against a test server and gates CI on failures. *(Added December 2026)*
 - **[Qoliber UCP Catalog](https://github.com/qoliber/ucp)** — Open-source Magento module for UCP catalog discovery, search, lookup, and product detail over REST; no checkout or payments. *(Added December 2026)*
 - **[Qoliber UCP MCP](https://github.com/qoliber/ucp-mcp)** — Optional MCP transport for the Qoliber Magento UCP catalog, exposing search, lookup, and product-detail tools. *(Added December 2026)*
 - **[ucp-ap2-go](https://github.com/abcubed3/ucp-ap2-go)** — Go SDK for UCP client and merchant flows with AP2 verification, REST/MCP transports, and checkout examples. *(Added December 2026)*
