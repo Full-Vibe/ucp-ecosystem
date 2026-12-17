@@ -2273,5 +2273,30 @@
     "sourceUrl": "https://github.com/saschawitaseck/ucp-conformance-action",
     "lastVerified": "2026-12-16",
     "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "frontvia-commerce",
+    "name": "Frontvia Commerce",
+    "description": "Merchant-owned agentic commerce infrastructure supporting UCP (2026-08-25) Shopping REST and PAP 1.0 (poppy.json) with deterministic multi-SKU quoting, PCI-isolated hosted PSP checkout handoff, and connectors for WooCommerce, Medusa v2, Shopify, and custom stores.",
+    "url": "https://frontvia.com/",
+    "category": "platforms",
+    "tags": [
+      "agentic-commerce",
+      "ucp",
+      "pap",
+      "woocommerce",
+      "medusa",
+      "hosted-checkout"
+    ],
+    "capabilities": [
+      "checkout",
+      "product-discovery"
+    ],
+    "ucpStatus": "ecosystem",
+    "addedDate": "2026-12-17",
+    "sourceUrl": "https://frontvia.com/learn/what-is-ucp/",
+    "docsUrl": "https://frontvia.com/blog/ucp-poppy-json-implementation-guide/",
+    "lastVerified": "2026-12-17",
+    "evidenceStatus": "source-verified"
   }
 ]
