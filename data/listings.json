@@ -2273,5 +2273,32 @@
     "sourceUrl": "https://github.com/saschawitaseck/ucp-conformance-action",
     "lastVerified": "2026-12-16",
     "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "frontvia-ai-commerce-checker",
+    "name": "Frontvia AI Commerce Checker",
+    "description": "Free client-side validator checking /.well-known/ucp (2026-08-25) and /.well-known/poppy.json (PAP 1.0) manifests across 16 deterministic discovery, session-isolation, and checkout handoff rules, with MIT-licensed reference JSON templates and CLI.",
+    "url": "https://frontvia.com/tools/ai-commerce-checker/",
+    "category": "developer-tools",
+    "tags": [
+      "validator",
+      "ucp",
+      "pap",
+      "poppy-json",
+      "open-source",
+      "testing"
+    ],
+    "capabilities": [
+      "checkout",
+      "product-discovery"
+    ],
+    "openSource": true,
+    "githubUrl": "https://github.com/frontvia/ucp-pap-merchant-examples",
+    "pricing": "free",
+    "ucpStatus": "ecosystem",
+    "addedDate": "2026-12-17",
+    "sourceUrl": "https://frontvia.com/tools/ai-commerce-checker/",
+    "lastVerified": "2026-12-17",
+    "evidenceStatus": "source-verified"
   }
 ]
