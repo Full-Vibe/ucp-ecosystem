@@ -109,6 +109,7 @@
 
 - **[MuseConnect](https://wordpress.org/plugins/museconnect/)** — Open-source WooCommerce plugin exposing a UCP profile, catalog reads, and checkout handoff. Autonomous Stripe checkout is opt-in with strict signature verification. *(Added December 2026)*
 - **[UCP catalog](https://ucpcatalog.anysdui.dev/)** — Searchable catalog of shops publishing UCP profiles, with JSON data, an API, and MCP shop-discovery tools. *(Added December 2026)*
+- **[acr-scanner (Agent Commerce Ratings)](https://github.com/aithos-ecommerce/acr-scanner)** — Open-source CLI and GitHub Action that score storefront readiness for AI shopping agents on a public, versioned grid, including UCP profile discovery, checkout capability and payment handlers. It does not validate profiles against the UCP schema or test a completed purchase. *(Added December 2026)*
 
 ## 🛒 Merchants
 
