@@ -2273,5 +2273,55 @@
     "sourceUrl": "https://github.com/saschawitaseck/ucp-conformance-action",
     "lastVerified": "2026-12-16",
     "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "barker",
+    "name": "Barker",
+    "description": "Laravel package exposing UCP discovery, catalog and location capabilities over REST and MCP; checkout is not implemented.",
+    "url": "https://github.com/Refactor-Circus/Barker",
+    "category": "developer-tools",
+    "sourceUrl": "https://github.com/Refactor-Circus/Barker",
+    "lastVerified": "2026-12-23",
+    "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "store2ucp",
+    "name": "store2ucp",
+    "description": "Early-stage tool that scrapes product pages and serves a UCP catalog over REST and MCP; no checkout or payments.",
+    "url": "https://github.com/MN-987/store2ucp",
+    "category": "developer-tools",
+    "sourceUrl": "https://github.com/MN-987/store2ucp",
+    "lastVerified": "2026-12-23",
+    "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "ucp-feed-diff",
+    "name": "UCP Feed Diff",
+    "description": "Offline checker for Google Merchant Center feed changes affecting UCP checkout and cart eligibility.",
+    "url": "https://github.com/raulkr/ucp-feed-diff",
+    "category": "developer-tools",
+    "sourceUrl": "https://github.com/raulkr/ucp-feed-diff",
+    "lastVerified": "2026-12-23",
+    "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "ucp-pap-merchant-examples",
+    "name": "UCP and PAP Merchant Reference Examples",
+    "description": "Community UCP merchant-profile examples and validator for WooCommerce, Medusa and custom-store adapters.",
+    "url": "https://github.com/frontvia/ucp-pap-merchant-examples",
+    "category": "developer-tools",
+    "sourceUrl": "https://github.com/frontvia/ucp-pap-merchant-examples",
+    "lastVerified": "2026-12-23",
+    "evidenceStatus": "source-verified"
+  },
+  {
+    "slug": "woocommerce",
+    "name": "WooCommerce",
+    "description": "WooCommerce 11.4 adds opt-in UCP shopping so AI assistants can search catalogs, build carts, apply coupons, and start checkout.",
+    "url": "https://woocommerce.com",
+    "category": "platforms",
+    "sourceUrl": "https://developer.woocommerce.com/2026/12/17/woocommerce-11-4-release-notes/",
+    "lastVerified": "2026-12-23",
+    "evidenceStatus": "source-verified"
   }
 ]

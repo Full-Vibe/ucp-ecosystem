@@ -32,6 +32,8 @@
 - **[Google Universal Cart](https://shopping.google.com)** — Google's cross-merchant shopping cart, available in the US across Search and the Gemini app with UCP-powered checkout. *(US launch October 2026)*
 - **[YouTube Ads UCP Checkout](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/)** — Google is rolling out UCP-powered Google Pay checkout in YouTube ads on mobile and connected TV in the US. *(Announced December 10, 2026)*
 
+- **[WooCommerce](https://woocommerce.com)** — WooCommerce 11.4 adds opt-in UCP shopping so AI assistants can search catalogs, build carts, apply coupons, and start checkout.
+
 ## 💳 Payment Handlers
 
 - **[Stripe](https://stripe.com)** — Payment infrastructure provider with first-class UCP payment token exchange and checkout integration.
@@ -109,6 +111,11 @@
 
 - **[MuseConnect](https://wordpress.org/plugins/museconnect/)** — Open-source WooCommerce plugin exposing a UCP profile, catalog reads, and checkout handoff. Autonomous Stripe checkout is opt-in with strict signature verification. *(Added December 2026)*
 - **[UCP catalog](https://ucpcatalog.anysdui.dev/)** — Searchable catalog of shops publishing UCP profiles, with JSON data, an API, and MCP shop-discovery tools. *(Added December 2026)*
+
+- **[Barker](https://github.com/Refactor-Circus/Barker)** — Laravel package exposing UCP discovery, catalog and location capabilities over REST and MCP; checkout is not implemented.
+- **[store2ucp](https://github.com/MN-987/store2ucp)** — Early-stage tool that scrapes product pages and serves a UCP catalog over REST and MCP; no checkout or payments.
+- **[UCP Feed Diff](https://github.com/raulkr/ucp-feed-diff)** — Offline checker for Google Merchant Center feed changes affecting UCP checkout and cart eligibility.
+- **[UCP and PAP Merchant Reference Examples](https://github.com/frontvia/ucp-pap-merchant-examples)** — Community UCP merchant-profile examples and validator for WooCommerce, Medusa and custom-store adapters.
 
 ## 🛒 Merchants
 
